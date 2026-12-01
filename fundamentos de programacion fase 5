@@ -1,0 +1,26 @@
+Estudiante = "Luis Hernando caballero herrera"
+cedula = 9771322
+grupo = "213022A_2204 Universidad unad fundamento de programacion"
+trabajo_final_semestre = "TRABAJO FINAL FASE 5 PROBLEMA 3"
+
+def calcular_cantidad_a_pedir(stock_actual, stock_minimo):
+    if stock_actual < stock_minimo:
+        return stock_minimo - stock_actual
+    else:
+        return 0
+
+
+# Estructura: (codigo, nombre, stock_actual, stock_minimo)
+inventario = [
+    ("TV001", "Televisor Lg", 10, 5),
+    ("NEV002", "Nevera Haceb", 3, 5),
+    ("LAV003", "Lavadora Electrolux", 2, 4),
+    ("EST004", "Estufa Mabe", 6, 3),
+    ("SON005", "Sonido Samsung", 1, 2),
+    ("MIN006", "Microondas Whirlpool", 0, 2)
+]
+
+print("LISTA DE ABASTECIMIENTO")
+for codigo, nombre, stock_actual, stock_minimo in inventario:
+    unidades_a_pedir = calcular_cantidad_a_pedir(stock_actual, stock_minimo)
+    print(f"{codigo} - {nombre}: pedir {unidades_a_pedir} unidades")
